@@ -5,7 +5,7 @@ edition = "2024"
 build = "build.rs"
 license = "MIT OR Apache-2.0"
 description = "Low-level bindings for Steam's sdkencryptedappticket"
-repository = "https://github.com/curtispuetz/steamworks-encrypted-app-ticket"
+repository = "https://github.com/joeblow2322/steamworks-encrypted-app-ticket"
 keywords = ["steam", "steamworks", "authentication", "gamedev"]
 categories = ["api-bindings", "game-development", "authentication"]
 

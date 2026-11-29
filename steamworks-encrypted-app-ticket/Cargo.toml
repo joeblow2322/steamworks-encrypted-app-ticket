@@ -4,7 +4,7 @@ version = "0.1.2"
 edition = "2024"
 license = "MIT OR Apache-2.0"
 description = "Safe Rust wrapper for decrypting Steam Encrypted App Tickets"
-repository = "https://github.com/curtispuetz/steamworks-encrypted-app-ticket"
+repository = "https://github.com/joeblow2322/steamworks-encrypted-app-ticket"
 keywords = ["steam", "steamworks", "authentication", "gamedev"]
 categories = ["api-bindings", "game-development", "authentication"]
 
